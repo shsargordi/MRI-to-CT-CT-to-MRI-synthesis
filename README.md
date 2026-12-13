@@ -23,3 +23,11 @@ Original paper: https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.16847
 ## Visualization & Metrics
 
 Use `ddpm.ipynb` to visualize final results and compute evaluation metrics.
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
